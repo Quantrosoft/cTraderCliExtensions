@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WfoCore/WfoCore.csproj" />
+  <Project Path="cTraderWfo/cTraderWfo.csproj" />
+</Solution>

@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- ctrader-wfo: standalone walk-forward optimization for cTrader cBots. It drives ONLY Spotware's original
+       ctrader-cli.exe (the one installed with cTrader) through its documented `backtest` and `optimize` commands and their
+       original options; the walk-forward orchestration is the WfoCore library (MIT, Quantrosoft). No dependency on any
+       cTrader assembly. net48 so it runs on any Windows 10/11 without installing a .NET runtime. -->
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>ctrader-wfo</AssemblyName>
+    <RootNamespace>CtraderWfo</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Company>Quantrosoft Pte. Ltd.</Company>
+    <Product>cTraderCliExtensions</Product>
+    <Copyright>Copyright (c) 2026 Quantrosoft Pte. Ltd. - MIT License</Copyright>
+    <Description>Walk-forward optimization for cTrader cBots on top of the original ctrader-cli.exe</Description>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- WfoCore: the shared walk-forward engine (Quantrosoft, MIT), the git submodule WfoCore\ of this repository
+         (github.com/Quantrosoft/WfoCore). Clone with the recurse-submodules switch, or run "git submodule update" with
+         the init switch in an existing clone; otherwise WfoCore\ is empty and this project does not build. -->
+    <ProjectReference Include="..\WfoCore\WfoCore.csproj" />
+    <!-- WfoCore's net48 build references System.Text.Json compile-only; this exe ships the package at runtime. -->
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+
+</Project>

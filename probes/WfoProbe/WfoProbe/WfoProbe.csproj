@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Probe cBot for ctrader-wfo tests: a moving-average cross with two optimizable integer parameters. Built with the
+       public cTrader.Automate SDK only; -p:AlgoPublish=false keeps the .algo out of Documents\cAlgo\Sources\Robots
+       (the SDK's default copies it there). Build:
+         dotnet build WfoProbe.csproj -c Release -p:AlgoPublish=false - -disable-build-servers
+       (write the last switch without the space; it is split here only so the XML comment stays valid). -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AlgoPublish>false</AlgoPublish>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="cTrader.Automate" Version="1.0.16" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Test stub for ctrader-wfo's CLI version check (Program.cs): answers "- -version" like the original launcher with
+       the version from the environment variable CLI_STUB_VERSION. Not part of the binary package. Build:
+         dotnet build CliVersionStub.csproj -c Release - -disable-build-servers
+       (write the switches without the space; they are split here only so the XML comment stays valid). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>CliVersionStub</AssemblyName>
+    <RootNamespace>CliVersionStub</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Company>Quantrosoft Pte. Ltd.</Company>
+    <Copyright>Copyright (c) 2026 Quantrosoft Pte. Ltd. - MIT License</Copyright>
+  </PropertyGroup>
+</Project>

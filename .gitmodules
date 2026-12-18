@@ -1,0 +1,3 @@
+[submodule "WfoCore"]
+	path = WfoCore
+	url = https://github.com/Quantrosoft/WfoCore.git

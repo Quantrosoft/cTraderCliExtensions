@@ -1,0 +1,10 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.algo
+*.algo.metadata
+TestResults/
+dist/
+__pycache__/
